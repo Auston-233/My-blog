@@ -1,6 +1,6 @@
 ---
 title: "AI大模型教我搭建Blog"
-date: 2026-12-09
+date: 2026-12-08
 draft: false
 ---
 
