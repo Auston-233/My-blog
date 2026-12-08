@@ -1,6 +1,7 @@
 baseURL = 'https://aublog.pages.dev/'
 languageCode = 'zh-cn'
-title = '我的個人部落格'
+title = '我的个人博客'
+theme = 'PaperMod'
 
 [module]
   [[module.imports]]
