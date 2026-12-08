@@ -2,7 +2,7 @@ baseURL = 'https://aublog.pages.dev/'
 languageCode = 'zh-cn'
 defaultContentLanguage = 'zh'
 hasCJKLanguage = true
-title = '我的个人博客'
+title = 'Aublog'
 theme = 'PaperMod'
 
 [outputs]
