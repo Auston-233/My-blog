@@ -1,0 +1,25 @@
+baseURL = 'https://my-blog.pages.dev/'
+languageCode = 'zh-cn'
+title = '我的个人博客'
+
+# 自动从 GitHub 导入 PaperMod 主题
+[module]
+  [[module.imports]]
+    path = 'github.com/adityatelange/hugo-PaperMod'
+
+[params]
+  description = "记录生活与技术的独立博客"
+  author = "YourName"
+  defaultTheme = "auto"
+
+[menu]
+  [[menu.main]]
+    identifier = "posts"
+    name = "文章"
+    url = "/posts/"
+    weight = 10
+  [[menu.main]]
+    identifier = "about"
+    name = "关于"
+    url = "/about/"
+    weight = 20
