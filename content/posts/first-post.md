@@ -2,6 +2,7 @@
 title: "AI大模型教我搭建Blog"
 date: 2026-12-08
 draft: false
+tags: ["随笔"]
 ---
 
 這是具有历史意义的一天，
