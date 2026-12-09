@@ -15,7 +15,7 @@ theme = 'PaperMod'
   ShowToc = true
 
   [params.homeInfoParams]
-    Title = "大事不糊涂，小事多指引👋"
+    Title = "大事不糊，小事多引"
     Content = "The sun is not free, yet the withered leaf is wonderfully free!"
 
   [params.label]
