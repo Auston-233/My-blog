@@ -8,7 +8,7 @@
 }
 
 /* 宣纸底色 + 朱砂红 */
-/* :root {
+:root {
   --theme: #f4efe4;
   --entry: #fbf8f0;
   --primary: #2b2623;
@@ -27,7 +27,7 @@
   --content: #d6cdbd;
   --border: #3d3833;
   --accent: #d9574b;
-} */
+}
 
 
 /* 文章卡片：细线边框 + 悬停时左侧出现朱红竖线 */
