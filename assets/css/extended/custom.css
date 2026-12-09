@@ -7,6 +7,12 @@
   color: #4f8cff;
 }
 
+body {
+  font-family: "Noto Serif SC", "Songti SC", "STSong", "SimSun", serif;
+  /* 轻微纸张颗粒 */
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.05'/%3E%3C/svg%3E");
+}
+
 /* 宣纸底色 + 朱砂红 */
 :root {
   --theme: #f4efe4;
@@ -44,6 +50,12 @@
   width: 3px; background: var(--accent);
   transform: scaleY(0); transform-origin: top;
   transition: transform .3s ease;
+}
+
+/* 文章卡片圆角 */
+.post-entry {
+  border-radius: 16px;
+  overflow: hidden; /* 让内部内容也被圆角裁切 */
 }
 .post-entry:hover { transform: translateY(-3px); border-color: var(--accent); }
 .post-entry:hover::before { transform: scaleY(1); }
