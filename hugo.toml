@@ -15,8 +15,8 @@ theme = 'PaperMod'
   ShowToc = true
 
   [params.homeInfoParams]
-    Title = "你好 👋"
-    Content = "这里记录我的想法。"
+    Title = "你好 Hello Hola 안녕하세요 Bonjour Привет Ciao Hallo こんにちは👋"
+    Content = "太阳是不自由的，枯叶却自由的很！"
 
   [[params.socialIcons]]
     name = "github"
