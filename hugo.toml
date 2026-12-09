@@ -13,7 +13,8 @@ theme = 'PaperMod'
   ShowReadingTime = true
   ShowCodeCopyButtons = true
   ShowToc = true
-
+  DateFormat = "2006-01-02 15:04:05"
+  
   [params.homeInfoParams]
     Title = "大事不糊，小事多引"
     Content = "The sun is not free, yet the withered leaf is wonderfully free!"
@@ -58,3 +59,4 @@ theme = 'PaperMod'
     [markup.goldmark.renderer]
       hardWraps = true
       unsafe = true
+
