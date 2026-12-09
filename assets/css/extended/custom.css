@@ -54,7 +54,7 @@ body {
 
 /* 文章卡片圆角 */
 .post-entry {
-  border-radius: 16px;
+  border-radius: 50px;
   overflow: hidden; /* 让内部内容也被圆角裁切 */
 }
 .post-entry:hover { transform: translateY(-3px); border-color: var(--accent); }
