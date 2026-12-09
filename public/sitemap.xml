@@ -2,21 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://aublog.pages.dev/posts/first-post/</loc>
+    <loc>/</loc>
+    <lastmod>2026-12-09T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>/posts/</loc>
+    <lastmod>2026-12-09T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>/tags/</loc>
+    <lastmod>2026-12-09T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>/posts/second-post/</loc>
+    <lastmod>2026-12-09T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>/tags/%E9%9A%8F%E7%AC%94/</loc>
+    <lastmod>2026-12-09T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>/posts/first-post/</loc>
     <lastmod>2026-12-08T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://aublog.pages.dev/</loc>
-    <lastmod>2026-12-08T00:00:00+00:00</lastmod>
+    <loc>/categories/</loc>
   </url><url>
-    <loc>https://aublog.pages.dev/posts/</loc>
-    <lastmod>2026-12-08T00:00:00+00:00</lastmod>
+    <loc>/archives/</loc>
   </url><url>
-    <loc>https://aublog.pages.dev/categories/</loc>
-  </url><url>
-    <loc>https://aublog.pages.dev/tags/</loc>
-  </url><url>
-    <loc>https://aublog.pages.dev/archives/</loc>
-  </url><url>
-    <loc>https://aublog.pages.dev/search/</loc>
+    <loc>/search/</loc>
   </url>
 </urlset>
