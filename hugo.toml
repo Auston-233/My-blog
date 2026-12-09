@@ -15,7 +15,7 @@ theme = 'PaperMod'
   ShowToc = true
 
   [params.homeInfoParams]
-    Title = "你好 Hello Hola 안녕하세요 Bonjour Привет Ciao Hallo こんにちは👋"
+    Title = "大事不糊涂，小事多指引👋"
     Content = "太阳是不自由的，枯叶却自由的很！"
 
   [params.label]
