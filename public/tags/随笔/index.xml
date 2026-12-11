@@ -2,39 +2,41 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
     <title>随笔 on Aublog</title>
-    <link>/tags/%E9%9A%8F%E7%AC%94/</link>
+    <link>https://special-acorn-77wpx479479qcrqp7-1313.app.github.dev/tags/%E9%9A%8F%E7%AC%94/</link>
     <description>Recent content in 随笔 on Aublog</description>
     <generator>Hugo</generator>
     <language>zh-cn</language>
-    <lastBuildDate>Wed, 09 Dec 2026 00:00:00 +0000</lastBuildDate>
-    <atom:link href="/tags/%E9%9A%8F%E7%AC%94/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Fri, 11 Dec 2026 19:49:00 +0800</lastBuildDate>
+    <atom:link href="https://special-acorn-77wpx479479qcrqp7-1313.app.github.dev/tags/%E9%9A%8F%E7%AC%94/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>跟谁在一起都成不了好朋友</title>
+      <link>https://special-acorn-77wpx479479qcrqp7-1313.app.github.dev/posts/fourth-post/</link>
+      <pubDate>Fri, 11 Dec 2026 19:49:00 +0800</pubDate>
+      <guid>https://special-acorn-77wpx479479qcrqp7-1313.app.github.dev/posts/fourth-post/</guid>
+      <description>&lt;p&gt;脑子总是在分析这段关系对我的影响，就是怕自己陷得太深，忘了自己，不是可能，就是一定会这样，怎么改都改不掉，就是太在乎别人的看法吧，认识人也只是累上加累，还不如当初不认识好呢，不知道什么叫朋友，渐渐的，也就不需要朋友了。&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>为了安静一直浮躁</title>
+      <link>https://special-acorn-77wpx479479qcrqp7-1313.app.github.dev/posts/third-post/</link>
+      <pubDate>Wed, 09 Dec 2026 22:44:00 +0800</pubDate>
+      <guid>https://special-acorn-77wpx479479qcrqp7-1313.app.github.dev/posts/third-post/</guid>
+      <description>&lt;p&gt;现在是北京时间晚上9点55分，刚刚空调管道那响了几声，让我想起之前老鼠通过空调管道跑进卧室，害得我几晚睡不着，在一个这么安静的家里，有时候有点动静确实还挺解闷的，特别是无聊的时候，但要是带来麻烦那就不行了，像蟑螂、蝙蝠都进来过，都处理的差不多了。&lt;/p&gt;</description>
+    </item>
     <item>
       <title>耐不住寂寞就接受诱惑</title>
-      <link>/posts/second-post/</link>
+      <link>https://special-acorn-77wpx479479qcrqp7-1313.app.github.dev/posts/second-post/</link>
       <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-      <guid>/posts/second-post/</guid>
-      <description>&lt;p&gt;时间来到2026年12月9号下午5点半&lt;/p&gt;</description>
+      <guid>https://special-acorn-77wpx479479qcrqp7-1313.app.github.dev/posts/second-post/</guid>
+      <description>&lt;p&gt;时间来到2026年12月9号下午5点半&lt;/p&gt;
+&lt;p&gt;心情非常的一般，没什么感觉，饥饿和贫穷对我的打击让我变得麻木，广州异常的降温，昨天还是25度左右，今天已经是16度了，之前肚子一饿就忍不住往外面馆子跑，吃一顿最便宜的15块的猪杂汤饭，明知道自己没钱了，还是照样跑出去吃，最怕还有其他小额的消费，积少成多，最后让我的现金流变差，但是吃多了就腻了，饿的时候就想起吃饱也就那样的感觉，也让我省了一点钱，只要不往外跑，消费就会少，都是以前积累的暴饮暴食的习惯，改起来真的是阻力重重，但也在改变。&lt;/p&gt;</description>
     </item>
     <item>
       <title>AI大模型教我搭建Blog</title>
-      <link>/posts/first-post/</link>
+      <link>https://special-acorn-77wpx479479qcrqp7-1313.app.github.dev/posts/first-post/</link>
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <guid>/posts/first-post/</guid>
-      <description>&lt;p&gt;這是具有历史意义的一天，&lt;br&gt;
-之前刚想看小红书的视频来搭建，想着想着还是用AI试试水，&lt;br&gt;
-没想到效果也不错，不会的就发截图和问题给Gemini跟Claude，&lt;br&gt;
-Gemini的免费额度用光了，降了级一般般，就换了Claude老师，&lt;br&gt;
-用下来还得是Claude老师专业，而且还有点人情味哈哈哈，&lt;br&gt;
-部署还是交给专业的Cloudflare，这一块它的护城河还是杠杠的，&lt;br&gt;
-现在的时间是来到2026年12月9日凌晨2点55分，12点半开始的吧，总共不用3个小时，&lt;br&gt;
-想到以前学计算机，连Github都要靠自己摸索，老师很垃圾，搞下来也是一头雾水，&lt;br&gt;
-现在学计算机都没有必要了，AI真的是要啥有啥，&lt;br&gt;
-搭建blog对于大模型来说不是so easy吗？简直是easy中的easy，&lt;br&gt;
-对于有想法的人AI简直是核武器，&lt;br&gt;
-迷茫的人会更迷茫，强大的人会更强大！贫富差距也是如此！&lt;br&gt;
-互联网终于有一块小空间是属于我的，更重要的是能实现我的言论自由！&lt;br&gt;
-想说啥就说啥不是每个人都能具备的哈哈哈&amp;hellip;&amp;hellip;..&lt;br&gt;
-祝大家晚安~&lt;/p&gt;</description>
+      <guid>https://special-acorn-77wpx479479qcrqp7-1313.app.github.dev/posts/first-post/</guid>
+      <description>&lt;p&gt;這是具有历史意义的一天，&lt;/p&gt;
+&lt;p&gt;之前刚想看小红书的视频来搭建，想着想着还是用AI试试水，没想到效果也不错，不会的就发截图和问题给Gemini跟Claude，Gemini的免费额度用光了，降了级一般般，就换了Claude老师，用下来还得是Claude老师专业，而且还有点人情味哈哈哈，部署还是交给专业的Cloudflare，这一块它的护城河还是杠杠的。&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
