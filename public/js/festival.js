@@ -5,7 +5,7 @@
   // type: fall=飘落, rise=上升, firework=烟花
   var FESTIVALS = {
     newyear:   { type: 'firework' },
-    spring:    { type: 'firework', extra: ['💰', '🪙', '💎', '🧧'], count: 22 },
+    spring:    { type: 'firework', extra: ['🎆', '🧨', '🎇', '🧧'], count: 22 },
     lantern:   { type: 'rise', icons: ['🏮'], count: 14 },
     qixi:      { type: 'rise', icons: ['✨', '💫'], count: 25 },
     dragon:    { type: 'fall', icons: ['🍃'], count: 22 },
@@ -13,7 +13,7 @@
     national:  { type: 'firework' },
     halloween: { type: 'fall', icons: ['🎃', '🦇', '👻'], count: 16 },
     dongzhi:   { type: 'fall', icons: ['❄'], count: 30 },
-    christmas: { type: 'fall', icons: ['❄', '❄', '❄', '❄', '🎄'], count: 45 }
+    christmas: { type: 'fall', icons: ['🎁', '🎗', '❄', '✨', '🎄'], count: 45 }
   };
 
   var DAY = 86400000;
@@ -178,15 +178,49 @@
 
   function spring() {
     if (W >= 1000) {   // 窄屏不挂春联，免得挡住正文
-      couplet('天增岁月人增寿', W - 45, 90);   // 上联在右
-      couplet('春满乾坤福满门', 45, 90);
+      couplet('捞乜都掂样样顺', W - 45, 90);   // 上联在右
+      couplet('赚到盆满钵满归', 45, 90);
       ctx.fillStyle = '#c8161d'; ctx.fillRect(W / 2 - 110, 70, 220, 48);
       ctx.fillStyle = '#ffd76a'; ctx.font = 'bold 30px serif'; ctx.textAlign = 'center';
-      ctx.fillText('四季长春', W / 2, 105); ctx.textAlign = 'start';
+      ctx.fillText('财源滚滚', W / 2, 105); ctx.textAlign = 'start';
     }
     var x = W >= 1000 ? 120 : 16;
     crackers(x, 0); crackers(W - x, 2);
     caishen();
+  }
+
+  // 点击效果：财神爷爆金币，圣诞老人撒礼物
+  var drops = [];
+  function hit(e) {
+    var x = e.clientX, y = e.clientY, k = W < 600 ? 0.6 : 1;
+    if (name === 'spring') {
+      var c = W < 600 ? 0.55 : 1;
+      return Math.hypot(x - (W - 90 * c), y - (H - 90 * c)) < 90 * c;
+    }
+    if (name === 'christmas') {
+      var sx = W - (clock * 110) % (W + 400 * k), sy = 150 + Math.sin(clock * 2) * 18;
+      return x > sx - 10 * k && x < sx + 300 * k && y > sy - 70 * k && y < sy + 30 * k;
+    }
+    return false;
+  }
+  window.addEventListener('click', function (e) {
+    if (!hit(e)) return;
+    e.preventDefault(); e.stopPropagation();   // 避免同时点开下面的链接
+    var icons = name === 'spring' ? ['💸', '💎', '🧧', '💰'] : ['🎁', '🎁', '🍬', '⭐'];
+    for (var i = 0; i < 36 && drops.length < 200; i++) {
+      drops.push({ icon: icons[i % icons.length], x: e.clientX, y: e.clientY,
+        vx: rand(-220, 220), vy: rand(-480, -120), size: rand(18, 34) });
+    }
+  }, true);
+  window.addEventListener('mousemove', function (e) {
+    document.documentElement.style.cursor = hit(e) ? 'pointer' : '';
+  });
+  function burst(dt) {
+    drops = drops.filter(function (d) {
+      d.vy += 600 * dt; d.x += d.vx * dt; d.y += d.vy * dt;
+      emoji(d.icon, d.x - d.size / 2, d.y, d.size);
+      return d.y < H + 40;
+    });
   }
 
   var last = 0;
@@ -227,6 +261,7 @@
     ctx.globalAlpha = 1;
     if (name === 'christmas') santa();
     if (name === 'spring') spring();
+    burst(dt);
     requestAnimationFrame(frame);
   }
   requestAnimationFrame(frame);
